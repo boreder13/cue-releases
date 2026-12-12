@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cue</title>
+    <link>https://boreder13.github.io/cue-releases/appcast.xml</link>
+    <description>Updates for Cue for Mac.</description>
+    <language>en</language>
+  </channel>
+</rss>
